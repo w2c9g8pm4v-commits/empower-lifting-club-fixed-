@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfd0ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#cfd0ff" stop-opacity=".10"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="14" width="228" height="228" rx="48" fill="#151518" stroke="#24242a" stroke-width="6"/>
+  <!-- simple 'viking + curl' mark -->
+  <path d="M84 90c10-20 26-32 44-32s34 12 44 32" fill="none" stroke="#ffffff" stroke-opacity=".92" stroke-width="10" stroke-linecap="round"/>
+  <path d="M70 92c12-18 24-22 30-22" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="10" stroke-linecap="round"/>
+  <path d="M186 92c-12-18-24-22-30-22" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="10" stroke-linecap="round"/>
+  <rect x="78" y="110" width="100" height="22" rx="11" fill="#0f0f12" stroke="#24242a" stroke-width="4"/>
+  <circle cx="108" cy="124" r="8" fill="#cfd0ff" opacity=".9"/>
+  <circle cx="148" cy="124" r="8" fill="#cfd0ff" opacity=".9"/>
+  <rect x="72" y="156" width="112" height="18" rx="9" fill="url(#g)" stroke="#cfd0ff" stroke-opacity=".35" stroke-width="4"/>
+  <rect x="56" y="150" width="18" height="30" rx="8" fill="url(#g)" stroke="#cfd0ff" stroke-opacity=".35" stroke-width="4"/>
+  <rect x="182" y="150" width="18" height="30" rx="8" fill="url(#g)" stroke="#cfd0ff" stroke-opacity=".35" stroke-width="4"/>
+</svg>

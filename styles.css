@@ -1,0 +1,206 @@
+/* Kev’s Jacked Tracker — v1
+   Theme: matte black / grey / white, big tappable controls, iPhone-friendly.
+*/
+:root{
+  --bg:#0b0b0c;
+  --card:#151518;
+  --card2:#1b1b20;
+  --text:#ffffff;
+  --muted:#b7b7c2;
+  --muted2:#8a8a96;
+  --line:#24242a;
+  --good:#4da3ff;
+  --warn:#f4c152;
+  --bad:#ff6b6b;
+  --accent:#ff8c32;
+  --shadow: 0 10px 28px rgba(0,0,0,.45);
+  --radius:16px;
+  --radius2:12px;
+  --pad:16px;
+  --tap:48px;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --beast: Impact, Haettenschweiler, "Arial Black", "SF Pro Display", "Segoe UI Black", var(--sans);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.topbar{
+  position:sticky; top:0;
+  background:linear-gradient(180deg, rgba(11,11,12,1), rgba(11,11,12,.92));
+  backdrop-filter: blur(8px);
+  border-bottom:1px solid var(--line);
+  padding: 14px var(--pad);
+  z-index:10;
+}
+.brand{display:flex; gap:12px; align-items:center}
+.logo{width:44px; height:44px; border-radius:12px; background:var(--card); padding:6px; border:1px solid var(--line)}
+.brand-title{
+  font-family:var(--beast);
+  letter-spacing:1px;
+  font-size:20px;
+  line-height:1.05;
+}
+.brand-subtitle{color:var(--muted2); font-size:12px; margin-top:3px}
+
+.container{
+  padding: var(--pad);
+  padding-bottom: 98px; /* for bottom nav */
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.h1{
+  font-family:var(--beast);
+  letter-spacing:1px;
+  font-size:22px;
+  margin: 8px 0 12px;
+}
+.h2{
+  font-family:var(--beast);
+  letter-spacing:.8px;
+  font-size:18px;
+  margin: 18px 0 10px;
+  color: var(--text);
+}
+.small{color:var(--muted2); font-size:12px}
+.row{display:flex; gap:10px; align-items:center}
+.spread{display:flex; justify-content:space-between; gap:10px; align-items:center}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow: var(--shadow);
+}
+.card.pad{padding:14px}
+.card2{background:var(--card2)}
+.divider{height:1px; background:var(--line); margin: 12px 0}
+
+button{
+  appearance:none;
+  border:1px solid var(--line);
+  background:var(--card2);
+  color:var(--text);
+  border-radius:14px;
+  height: var(--tap);
+  padding:0 14px;
+  font-weight:700;
+  font-size:14px;
+}
+button.primary{
+  background: linear-gradient(180deg, rgba(255,140,50,.18), rgba(255,140,50,.08));
+  border-color: rgba(255,140,50,.35);
+}
+button.ghost{
+  background: transparent;
+}
+button.danger{border-color: rgba(255,107,107,.35); background: rgba(255,107,107,.08)}
+button.good{border-color: rgba(68,209,142,.35); background: rgba(68,209,142,.10)}
+button:active{transform: scale(.99)}
+.btnblock{width:100%}
+.btngroup{display:flex; gap:10px; flex-wrap:wrap}
+.pill{
+  display:inline-flex; align-items:center; gap:8px;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.04);
+  color:var(--muted);
+  font-size:12px;
+  font-weight:700;
+}
+.pill.good{border-color: rgba(68,209,142,.35); color: #c8ffe6}
+.pill.warn{border-color: rgba(244,193,82,.35); color: #ffe9bb}
+
+input, textarea, select{
+  width:100%;
+  background:#0f0f12;
+  color:var(--text);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding: 12px 12px;
+  font-size:16px;
+}
+input.smallin{padding:10px 10px; font-size:16px}
+label{display:block; color:var(--muted2); font-size:12px; margin: 10px 0 6px}
+
+.splitgrid{display:grid; grid-template-columns: 1fr; gap:12px}
+.splitbtn{
+  display:flex; justify-content:space-between; align-items:center;
+  min-height:64px;
+  padding: 14px 14px;
+  text-align:left;
+}
+.splitbtn .title{font-family:var(--beast); letter-spacing:1px; font-size:18px}
+.splitbtn .chev{color:var(--muted2); font-size:18px}
+
+.bottombar{
+  position:fixed; bottom:0; left:0; right:0;
+  background: rgba(11,11,12,.96);
+  border-top:1px solid var(--line);
+  display:flex;
+  justify-content:space-around;
+  padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+  z-index:20;
+}
+.navbtn{
+  width: 32%;
+  height: 56px;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  align-items:center;
+  justify-content:center;
+  border-radius:14px;
+  background: transparent;
+}
+.navbtn.active{background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.10)}
+.navicon{font-size:18px}
+.navbtn span{font-size:12px; color: var(--muted)}
+.navbtn.active span{color: var(--text)}
+
+.exerciseCard{padding:14px}
+.exTitle{font-family:var(--beast); letter-spacing:.9px; font-size:18px}
+.exMeta{display:flex; gap:10px; flex-wrap:wrap; margin-top:8px}
+.lastLine{color:var(--muted); font-size:13px; margin-top:8px; font-family:var(--mono)}
+.setRow{
+  display:grid;
+  grid-template-columns: 60px 1fr 1fr 52px;
+  gap:10px;
+  align-items:center;
+  margin-top:10px;
+}
+.setLbl{color:var(--muted2); font-size:12px}
+.check{
+  height:44px; width:52px;
+  display:flex; align-items:center; justify-content:center;
+  border-radius:12px;
+  border:1px solid var(--line);
+  background: rgba(255,255,255,.04);
+  font-weight:900;
+}
+.check.done{border-color: rgba(68,209,142,.4); background: rgba(68,209,142,.12); color: #c8ffe6}
+.targetLine{margin-top:10px; color: var(--muted); font-size:13px}
+.kbd{font-family:var(--mono); font-size:12px; color:var(--muted)}
+.toast{
+  position:fixed;
+  left:50%;
+  transform:translateX(-50%);
+  bottom: 86px;
+  background: rgba(21,21,24,.95);
+  border:1px solid rgba(255,255,255,.10);
+  padding: 10px 12px;
+  border-radius: 14px;
+  color: var(--text);
+  font-size: 13px;
+  box-shadow: var(--shadow);
+  z-index: 50;
+  max-width: 92vw;
+}
